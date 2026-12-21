@@ -30,6 +30,16 @@ Bjälklagen i våra hus är tunna, vilket innebär att det finns stor risk att b
 
 Vid flytt av golvbrunn ska skiss alltid medföljas förfrågan.
 
+Vid större renoveringar av badrum ska golvbrunnen bytas till en ny brunn som är godkänd enligt gällande branschregler. Föreningen står för kostnaden av golvbrunn och arbete, upp till 3 000 kr. För att ta del av bidraget, skicka in följande uppgifter till [info@brfstyrmannen.se](mailto:info@brfstyrmannen.se):
+
+* En kopia på fakturan, där golvbrunnsbytet är utbruten till en egen post.
+* Bankuppgifter dit pengarna ska betalas ut:
+  * För- och efternamn på ägaren av kontot
+  * Clearingnummer
+  * Kontonummer
+
+Bidraget betalas ut efter att fakturan är betald och godkänd av styrelsen.
+
 ## Vattenrör
 
 Om det ska göras ändringar innan första ballofixen i lägnheten ska vår samarbetspartner [VVS Installatören i Gävle](https://vvsinstallatoren.se/) användas. Vattenrör efter första ballofixen faller under lägenhetsinnehavarens ansvarsområde så där får ni anlita valfri entreprenör. Fråga alltid efter [Säker Vatten](https://sakervatten.se/).
@@ -40,4 +50,4 @@ Reglerna om ventilation är långa så de har fått sin [egen sida här](ventila
 
 ---
 
-*Sidan uppdaterad: 2026-10-01*
+*Sidan uppdaterad: 2026-12-21*
