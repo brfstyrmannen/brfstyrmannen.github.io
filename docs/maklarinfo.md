@@ -50,7 +50,7 @@ Här kan du som fastighetsmäklare hitta grundläggande information för Brf Sty
 **Städning:** Städtjänst AB  
 **Trädgårdsskötsel:** Co-Fi Allservice AB  
 **Styrelsemöten:** Ca 1 gång/månad  
-**Senaste justering av årsavgift:** 1 feb 2026 +7%  
+**Senaste justering av årsavgift:** 1 jan 2027 +5,9%  
 
 ## Överlåtelser
 **Juridisk person:** Vi godtar inte juridisk person som medlem i föreningen.  
@@ -58,4 +58,4 @@ Här kan du som fastighetsmäklare hitta grundläggande information för Brf Sty
 
 ---
 
-*Sidan uppdaterad: 2026-10-01*
+*Sidan uppdaterad: 2026-12-21*
